@@ -120,6 +120,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/kambojmayan-png/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1207-unique-number-of-occurrences](https://github.com/kambojmayan-png/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kambojmayan-png/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1929-concatenation-of-array](https://github.com/kambojmayan-png/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kambojmayan-png/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/kambojmayan-png/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/kambojmayan-png/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -321,6 +322,7 @@
 | [0258-add-digits](https://github.com/kambojmayan-png/Leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/kambojmayan-png/Leetcode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/kambojmayan-png/Leetcode/tree/master/0682-baseball-game) |
+| [1929-concatenation-of-array](https://github.com/kambojmayan-png/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
