@@ -1,8 +1,9 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        arr = set()
+        hashmap = {}
+
         for num in nums:
-            if num in arr:
+            if num in hashmap:
                 return True
-            arr.add(num)
+            hashmap[num] = 1
         return False
