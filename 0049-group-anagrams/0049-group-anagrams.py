@@ -6,11 +6,11 @@ class Solution(object):
             count = [0] * 26
             key = ""
             for ch in word:
-                count[ord(ch) - ord('a')] += 1
+                count[ord(ch) - 97] += 1
 
             for i in range(26):
                 if count[i] != 0:
-                    key += chr(i + ord('a')) + str(count[i])
+                    key += chr(i + 97) + str(count[i])
 
             if key not in hashmap:
                 hashmap[key] = []
