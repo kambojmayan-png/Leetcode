@@ -12,6 +12,6 @@ class Solution(object):
             if ch not in hash1 or hash1[ch] == 0:
                 return False
             
-            hash1[ch] = hash1.get(ch, 0) - 1
+            hash1[ch] -= 1
 
         return True
