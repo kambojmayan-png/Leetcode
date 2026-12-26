@@ -4,17 +4,12 @@ class Solution(object):
         hashmap = {}
         for word in strs:
             count = [0] * 26
-            key = ""
             for ch in word:
                 count[ord(ch) - 97] += 1
 
-            for i in range(26):
-                if count[i] != 0:
-                    key += chr(i + 97) + str(count[i])
+            if tuple(count) not in hashmap:
+                hashmap[tuple(count)] = []
 
-            if key not in hashmap:
-                hashmap[key] = []
-
-            hashmap[key].append(word)
+            hashmap[tuple(count)].append(word)
 
         return list(hashmap.values())
