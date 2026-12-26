@@ -1,12 +1,20 @@
-class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        res = defaultdict(list)
+from collections import Counter
+class Solution(object):
+    def groupAnagrams(self, strs):
+        hashmap = {}
+        for word in strs:
+            count = [0] * 26
+            key = ""
+            for ch in word:
+                count[ord(ch) - ord('a')] += 1
 
-        for s in strs:
-            count = [0]*26 # a - z
-            for i in s:
-                count[ord(i) - ord("a")] += 1
-            
-            res[tuple(count)].append(s)
-        
-        return list(res.values())
+            for i in range(26):
+                if count[i] != 0:
+                    key += chr(i + ord('a')) + str(count[i])
+
+            if key not in hashmap:
+                hashmap[key] = []
+
+            hashmap[key].append(word)
+
+        return list(hashmap.values())
