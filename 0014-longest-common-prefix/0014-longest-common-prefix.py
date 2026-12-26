@@ -4,7 +4,7 @@ class Solution(object):
         res = ""
         for i in range(len(strs[0])):
             for word in strs:
-                if not i < len(word):
+                if i == len(word):
                     return res
                 if strs[0][i] != word[i]:
                     return res
