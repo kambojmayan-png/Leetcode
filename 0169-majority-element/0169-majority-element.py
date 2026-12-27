@@ -1,14 +1,14 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-        count = 0
-        num = 0
-        for element in nums:
-            if count == 0:
-                count += 1
-                num = element
-            elif num == element:
-                count += 1
-            else:
-                count -= 1
+        hashmap = {}
+        for num in nums:
+            hashmap[num] = hashmap.get(num, 0) + 1
 
-        return num
+        max_value = 0
+        max_key = 0
+        for k, v in hashmap.items():
+            if max_value < v:
+                max_value = v
+                max_key = k
+
+        return max_key
