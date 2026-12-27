@@ -1,10 +1,11 @@
-class Solution:
-    def removeElement(self, nums: list[int], val: int) -> int:
-        k = 0
+class Solution(object):
+    def removeElement(self, nums, val):
+        res = 0
+        cur = -1
+        for index in range(len(nums)):
+            if nums[index] != val:
+                cur += 1
+                nums[cur], nums[index] = nums[index], nums[cur]
+                res += 1
 
-        for i in range(len(nums)):
-            if nums[i] != val:
-                nums[k] = nums[i]
-                k += 1
-
-        return k
+        return res
