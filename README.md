@@ -52,6 +52,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/kambojmayan-png/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kambojmayan-png/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/kambojmayan-png/Leetcode/tree/master/0567-permutation-in-string) |
+| [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 | [0771-jewels-and-stones](https://github.com/kambojmayan-png/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0981-time-based-key-value-store](https://github.com/kambojmayan-png/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [1207-unique-number-of-occurrences](https://github.com/kambojmayan-png/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -111,6 +112,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/kambojmayan-png/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/kambojmayan-png/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/kambojmayan-png/Leetcode/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/kambojmayan-png/Leetcode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/kambojmayan-png/Leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/kambojmayan-png/Leetcode/tree/master/0853-car-fleet) |
@@ -312,6 +314,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/kambojmayan-png/Leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kambojmayan-png/Leetcode/tree/master/0155-min-stack) |
+| [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 | [0981-time-based-key-value-store](https://github.com/kambojmayan-png/Leetcode/tree/master/0981-time-based-key-value-store) |
 ## Newton's Method
 |  |
@@ -387,6 +390,7 @@
 | [0143-reorder-list](https://github.com/kambojmayan-png/Leetcode/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/kambojmayan-png/Leetcode/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/kambojmayan-png/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 ## Recursion
 |  |
 | ------- |
@@ -427,4 +431,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/kambojmayan-png/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
