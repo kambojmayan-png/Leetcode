@@ -1,12 +1,21 @@
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
-        def selection(nums):
-            for i in range(len(nums) - 1):
-                key = i
-                for j in range(i + 1, len(nums)):
-                    if nums[j] < nums[key]:
-                        key = j
-                nums[i],nums[key] = nums[key],nums[i]
-            return nums
+        def partition(nums, st, end):
+            pivot = nums[end]
+            j = st - 1
+            for i in range(st,end):
+                if nums[i] <= pivot:
+                    j += 1
+                    nums[j],nums[i] = nums[i],nums[j]
+            nums[j + 1],nums[end] = nums[end],nums[j + 1]
+            return j + 1
 
-        return selection(nums)
+        def quickSort(nums, st, end):
+            if st >= end:
+                return
+            mid = partition(nums, st, end)
+
+            quickSort(nums, st, mid - 1)
+            quickSort(nums, mid + 1, end)
+
+        quickSort(nums, 0, len(nums) - 1)
