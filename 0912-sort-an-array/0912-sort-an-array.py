@@ -1,33 +1,39 @@
-class Solution(object):
-    def merge(self, st, mid, end, arr):
-        ARR = []
-        i,j = st,mid+1
-        while i <= mid and j <= end:
-            if arr[i] < arr[j]:
-                ARR.append(arr[i])
+class Solution:
+    def sortArray(self, nums: list[int]) -> list[int]:
+        def mergeSort(arr, st, end):
+            if st == end:
+                return arr
+            mid = (st + end)//2
+            mergeSort(arr, st, mid)
+            mergeSort(arr, mid + 1, end)
+
+            merge(arr, st, mid, end)
+
+            return arr
+
+        def merge(arr, st, mid, end):
+            left, right = arr[st:mid + 1], arr[mid + 1:end + 1]
+            i,j,k = 0,0,st
+
+            while i < len(left) and j < len(right):
+                if left[i] <= right[j]:
+                    arr[k] = left[i]
+                    i += 1
+
+                else:
+                    arr[k] = right[j]
+                    j += 1
+
+                k += 1
+            
+            while i < len(left):
+                arr[k] = left[i]
+                k += 1
                 i += 1
-            else:
-                ARR.append(arr[j])
+
+            while j < len(right):
+                arr[k] = right[j]
+                k += 1
                 j += 1
 
-        ARR.extend(arr[i:mid + 1])
-        ARR.extend(arr[j:end + 1])
-
-        arr[st:end+1] = ARR
-
-    def mergeSort(self, st, end, arr):
-        if st>=end:
-            return
-
-        mid = (st - end)//2 + end
-
-        self.mergeSort(st, mid, arr)
-        self.mergeSort(mid+1, end, arr)
-
-        self.merge(st, mid, end, arr)
-
-    def sortArray(self, nums):
-
-        self.mergeSort(0, len(nums) - 1, nums)
-
-        return nums
+        return mergeSort(nums, 0, len(nums) - 1)
