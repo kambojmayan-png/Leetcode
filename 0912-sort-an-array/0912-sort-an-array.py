@@ -1,7 +1,6 @@
 class Solution(object):
-    def merge(self, st, end, arr):
+    def merge(self, st, mid, end, arr):
         ARR = []
-        mid = (st + end)//2 
         i,j = st,mid+1
         while i <= mid and j <= end:
             if arr[i] < arr[j]:
@@ -25,7 +24,7 @@ class Solution(object):
         self.mergeSort(st, mid, arr)
         self.mergeSort(mid+1, end, arr)
 
-        self.merge(st, end, arr)
+        self.merge(st, mid, end, arr)
 
     def sortArray(self, nums):
 
