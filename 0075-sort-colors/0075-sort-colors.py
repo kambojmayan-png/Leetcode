@@ -1,21 +1,22 @@
 class Solution:
-    def sortColors(self, nums: list[int]) -> None:
-        def partition(nums, st, end):
-            pivot = nums[end]
-            j = st - 1
-            for i in range(st,end):
-                if nums[i] <= pivot:
-                    j += 1
-                    nums[j],nums[i] = nums[i],nums[j]
-            nums[j + 1],nums[end] = nums[end],nums[j + 1]
-            return j + 1
+    def sortColors(self, nums: List[int]) -> None:
+        """
+        Do not return anything, modify nums in-place instead.
+        """
+        l, r = 0, len(nums) - 1
+        i = 0
 
-        def quickSort(nums, st, end):
-            if st >= end:
-                return
-            mid = partition(nums, st, end)
+        def swap(i, j):
+            temp = nums[i]
+            nums[i] = nums[j]
+            nums[j] = temp
 
-            quickSort(nums, st, mid - 1)
-            quickSort(nums, mid + 1, end)
-
-        quickSort(nums, 0, len(nums) - 1)
+        while i <= r:
+            if nums[i] == 0:
+                swap(l, i)
+                l += 1
+            elif nums[i] == 2:
+                swap(i, r)
+                r -= 1
+                i -= 1
+            i += 1
