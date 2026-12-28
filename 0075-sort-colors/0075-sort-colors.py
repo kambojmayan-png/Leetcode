@@ -1,8 +1,5 @@
 class Solution:
     def sortColors(self, nums: List[int]) -> None:
-        """
-        Do not return anything, modify nums in-place instead.
-        """
         l, r = 0, len(nums) - 1
         i = 0
 
