@@ -13,7 +13,7 @@ class Solution:
 
         res = []
         for index in range(len(count) - 1, -1, -1):
-            for num in count[index]:
-                    res.append(num)
+            if count[index]:
+                res.extend(count[index])
             if len(res) == k:
                 return res
