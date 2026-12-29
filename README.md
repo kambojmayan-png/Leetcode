@@ -107,6 +107,7 @@
 | [0268-missing-number](https://github.com/kambojmayan-png/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kambojmayan-png/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/kambojmayan-png/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/kambojmayan-png/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/kambojmayan-png/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/kambojmayan-png/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kambojmayan-png/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -235,6 +236,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/kambojmayan-png/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/kambojmayan-png/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/kambojmayan-png/Leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/kambojmayan-png/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
@@ -324,6 +326,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/kambojmayan-png/Leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kambojmayan-png/Leetcode/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/kambojmayan-png/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/kambojmayan-png/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kambojmayan-png/Leetcode/tree/master/0706-design-hashmap) |
 | [0981-time-based-key-value-store](https://github.com/kambojmayan-png/Leetcode/tree/master/0981-time-based-key-value-store) |
