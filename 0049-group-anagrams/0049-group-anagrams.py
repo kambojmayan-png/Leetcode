@@ -4,7 +4,11 @@ class Solution:
         hashmap = {}
 
         for word in strs:
-            key = frozenset(Counter(word).items())
+            count = [0] * 26
+            for ch in word:
+                count[ord(ch) - ord('a')] += 1
+
+            key = tuple(count)
             if key not in hashmap:
                 hashmap[key] = []
 
