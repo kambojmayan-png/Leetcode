@@ -1,7 +1,15 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-        hashmap = {}
-        for num in nums:
-            hashmap[num] = hashmap.get(num, 0) + 1
+        res = 0
+        count = 0
 
-        return max(hashmap.items(), key=lambda pair: pair[1])[0]
+        for num in nums:
+            if count == 0:
+                res = num
+                count += 1
+            elif res == num:
+                count += 1
+            else:
+                count -= 1
+        
+        return res
