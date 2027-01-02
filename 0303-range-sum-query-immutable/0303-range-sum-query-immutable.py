@@ -1,18 +1,12 @@
 class NumArray:
 
     def __init__(self, nums: list[int]):
-        self.nums = nums
-        self.pre = []
-        count = 0
-        for num in self.nums:
-            count += num
-            self.pre.append(count)
+        self.pre = [0]
+        for num in nums:
+            self.pre.append(self.pre[-1] + num)
 
     def sumRange(self, left: int, right: int) -> int:
-        if left == 0:
-            return self.pre[right]
-            
-        return self.pre[right] - self.pre[left - 1]
+        return self.pre[right + 1] - self.pre[left]
 
         
 
